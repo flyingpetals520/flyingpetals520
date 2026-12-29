@@ -39,6 +39,8 @@ _Attention 时代炼丹师 ⚡ · 折腾 Vibe coding 工具链_
 - 🤖 **Agent for Autoresearch** —— 让 LLM Agent 真正参与搜集阅读论文 → 想法碰撞 → 实验开展 → 高质量产出的闭环（成熟框架太多了，explore ING）
 - 🐈 **共情设计** —— 好看好用又温馨的 GUI 界面，严肃工具也可以有温度
 
+Update：目前和师弟开始搭建新的项目，响应 “大bench” 时代（lol），依托专业知识资源，面向电磁信号专业领域，构建 AI4S 数据基础设施与评测 benchmark——TeleX，填补 LLM/智能体在电磁信号多模态感知与复杂决策能力上缺乏标准化评测的空白。包含 TeleX Hub 底座，和通信多领域的评测任务体系TeleX Benchmark和TeleX RSI Benchmark，覆盖蜂窝通信、雷达电子对抗、反无人机集群、共享频谱与物联网、通感一体化等复杂场景，目前处于开发原型状态，后续即将上线！
+
 ---
 
 ## 🛠️ 正在搓的轮子
